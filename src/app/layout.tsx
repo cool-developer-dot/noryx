@@ -10,9 +10,9 @@ const geist = Geist({
   display: "swap",
 });
 
-const TITLE = "NORYX: Find leads, reach them and close";
+const TITLE = "NORYX: Your Personal AI Engine for Work and Every App";
 const DESCRIPTION =
-  "NORYX finds your leads for you, with their verified work emails and phone numbers, keeps them in one pipeline, reaches them from your own accounts on six channels and answers every reply with you.";
+  "NORYX is your personal AI engine. It learns how you work, then does it: answers, messages, tasks and automations in Gmail, Slack, Trello and WhatsApp.";
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://heynoryx.com"),
@@ -24,7 +24,7 @@ export const metadata: Metadata = {
 };
 
 export const viewport: Viewport = {
-  themeColor: "#07080a",
+  themeColor: "#f2ece2",
   width: "device-width",
   initialScale: 1,
 };
